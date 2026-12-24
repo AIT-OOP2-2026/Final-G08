@@ -1,7 +1,7 @@
 # 第12回グループワークレポート
-# アプリ名: 人生シミュレーションゲーム（仮）
+# アプリ名: 人生シミュレーションゲーム
 
-概要:
+概要:自分のその後の人生を選択肢付きでシミュレーションできる
 
 
 ## メンバーと担当
@@ -60,8 +60,8 @@ peewee==4.5.3
 
 1. このリポジトリをクローンする
 ```bash
-git clone https://github.com/AIT-OOP2-2026/library-management-app-08.git
-cd library-management-app-08
+git clone https://github.com/AIT-OOP2-2026/Final-G08
+cd Final-G08
 ```
 2. 必要なライブラリをインストールする
 ```bash
@@ -72,7 +72,6 @@ pip install Flask==3.1.3 peewee==4.5.3
 python app.py
 ```
 4. ブラウザで http://localhost:8080 を開く
-5. 「ユーザー」「本」「貸出一覧」からデータを登録すると、トップページにグラフが表示されます
 
 ※ 以前のバージョンを動かしたことがある場合は、起動前に `my_database.db` を削除してください。
 
